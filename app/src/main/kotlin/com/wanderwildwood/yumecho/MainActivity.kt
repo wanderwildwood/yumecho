@@ -48,13 +48,18 @@ import com.wanderwildwood.yumecho.ui.nightHeadingInFile
 import com.wanderwildwood.yumecho.ui.timeAndLengthInFile
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 import com.wanderwildwood.yumecho.ui.ArmedScope
 
 /** File writes that must finish even if the screen they were started from is gone. */
 private val writes = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+
+/** Whether [KeepRunning] watches already: once for the life of the app, however often its window is made. */
+private var keeping = false
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -63,6 +68,11 @@ class MainActivity : ComponentActivity() {
         InNotes.init(this)
         DreamSync.init(this)
         Speech.init(this)
+        if (!keeping) {
+            keeping = true
+            // While armed, the night's own service stands already.
+            KeepRunning.whileBusy(this, MainScope(), combine(Transcriber.hearing, Night.state) { hearing, night -> hearing != null && night == Night.State.RESTING })
+        }
         setContent {
             // A steady cursor: nothing on an e-ink screen should blink.
             CompositionLocalProvider(LocalCursorBlinkEnabled provides false) {

@@ -93,6 +93,7 @@
             </intent-filter>
         </service>
 
+        <service android:name=".KeepRunning" android:exported="false" />
     </application>
 
 </manifest>
