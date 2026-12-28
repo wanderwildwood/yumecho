@@ -64,6 +64,8 @@ private var keeping = false
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // The volume buttons set the sound this app plays, also while nothing is playing.
+        volumeControlStream = android.media.AudioManager.STREAM_MUSIC
         Dreams.init(this)
         InNotes.init(this)
         DreamSync.init(this)
