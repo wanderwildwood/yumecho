@@ -206,7 +206,7 @@ fun SettingsScreen(onBack: () -> Unit, onAbout: () -> Unit) {
                 }
                 Spacer(Modifier.height(12.dp))
             }
-            item {
+            if (DarkMode.ownSwitch(context)) item {
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
