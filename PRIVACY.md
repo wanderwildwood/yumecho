@@ -1,5 +1,7 @@
 # Privacy
 
+Last updated 29 December 2026.
+
 Dream Log records you in bed, turns what you say into words, and keeps both on the phone. It
 never sends any of it anywhere unless you ask. There are two exceptions, both yours to make.
 "Keep dreams in Memo" hands the words, not the recordings, to Memo on the same phone, which
@@ -205,6 +207,12 @@ Since Dream Log keeps what it stores only on your phone, you can exercise most o
 Dream Log connects to Hugging Face, only to download a speech model. Hugging Face is separate from this app and from its developer, and what it receives (an ordinary download request: your address on the internet and the time) is covered by its own privacy policy, <https://huggingface.co/privacy>; ask Hugging Face about what it holds.
 If you point Dream Log at a server of your own, what that server keeps is yours to manage.
 <!-- /shared-about privacy section -->
+
+<!-- shared-about legal section -->
+## Legal basis (EU / EEA and UK)
+
+The app gives the developer no personal data, so the developer needs no legal basis for it under the GDPR. What the app does on this phone, it does for you and for your own use. When it contacts a service or a server, it does so to provide a feature you use (Article 6(1)(b) GDPR).
+<!-- /shared-about legal section -->
 
 ## Changes
 
