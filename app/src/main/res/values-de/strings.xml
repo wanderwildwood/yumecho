@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dream Log</string>
+
+    <!-- ============================================================ -->
+    <!-- The log: the one main screen -->
+
+    <!-- Top bar title: the app's name -->
+    <string name="log_title">Dream Log</string>
+    <!-- Info button in the top bar, read aloud by a screen reader -->
+    <string name="log_cd_about">Über</string>
+    <!-- Cog button in the top bar, read aloud by a screen reader -->
+    <string name="log_cd_settings">Einstellungen</string>
+
+    <!-- The button that starts listening for the night (verb) -->
+    <string name="log_arm">Für die Nacht scharf schalten</string>
+    <!-- Under the arm button, before arming -->
+    <string name="log_how">Wenn du dann aus einem Traum aufwachst, drück eine Lautstärketaste und erzähl ihn. Ein Summen bedeutet, dass zugehört wird. Drück erneut oder hör auf zu sprechen, dann bedeuten zwei Summtöne, dass es aufgehört hat. Ein langes Summen bedeutet, dass nichts aufgenommen wurde.</string>
+    <!-- While armed -->
+    <string name="log_armed">Scharf geschaltet. Drück eine Lautstärketaste zum Aufnehmen.</string>
+    <string name="log_recording">Aufnahme läuft.</string>
+    <!-- The button that stops listening (verb) -->
+    <string name="log_disarm">Ausschalten</string>
+
+    <!-- Before the microphone permission is granted -->
+    <string name="log_mic_why">Dream Log braucht das Mikrofon, um aufzunehmen, was du sagst. Die App sendet eine Aufnahme nie irgendwohin; sie verlässt das Telefon nur in einer Sicherung, die du selbst speicherst.</string>
+    <!-- Button that asks for the microphone permission (verb) -->
+    <string name="log_allow">Erlauben</string>
+    <string name="log_open_settings">App-Einstellungen öffnen</string>
+    <string name="log_mic_off">Das Mikrofon ist für Dream Log ausgeschaltet, und das Telefon fragt nicht noch einmal. Erlaube es unter Berechtigungen in den Einstellungen der App und komm dann zurück.</string>
+
+    <string name="log_empty">Noch keine Träume.</string>
+
+    <!-- At the foot of the log: writes every dream's words into one file (verb phrase) -->
+    <string name="log_export">Worte in eine Datei speichern</string>
+    <!-- Under it, before it is pressed -->
+    <string name="log_export_what">Jeder Traum in einer Textdatei, der älteste zuerst, zum Kopieren auf einen Computer und Aufschreiben. Sie enthält, was gehört wurde und wann, aber nicht die Aufnahmen, und kann nicht wiederhergestellt werden: Nutze dafür Sicherung speichern in den Einstellungen.</string>
+    <!-- Under it, once the file is written -->
+    <string name="log_export_saved">Gespeichert.</string>
+    <!-- Under it, when the file could not be written -->
+    <string name="log_export_failed">Die Datei konnte nicht geschrieben werden. Nichts wurde gespeichert.</string>
+
+    <!-- A heading over one night's dreams. %1$s is a date, e.g. "Friday 25 September" -->
+    <string name="night_of">Nacht vom %1$s</string>
+
+    <!-- A dream in the list, before its words are known -->
+    <string name="dream_waiting">Noch nicht gehört</string>
+    <string name="dream_hearing">Wird gerade gehört</string>
+    <!-- A recording in which nothing louder than the room was picked up -->
+    <string name="dream_nothing">Nichts gesagt</string>
+
+    <!-- How long a recording is. %1$d is a number -->
+    <plurals name="duration_seconds">
+        <item quantity="one">%1$d Sekunde</item>
+        <item quantity="other">%1$d Sekunden</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="one">%1$d Minute</item>
+        <item quantity="other">%1$d Minuten</item>
+    </plurals>
+    <!-- A time or a night, and how long, on one line, e.g. "03:12 · 2 minutes" or "Night of Friday 25 September · 2 minutes" -->
+    <string name="time_and_length">%1$s · %2$s</string>
+
+    <!-- ============================================================ -->
+    <!-- One dream -->
+
+    <!-- Top bar button, read aloud by a screen reader -->
+    <string name="dream_cd_close">Schließen</string>
+    <!-- Under the words: the transcript is the phone's guess, and the recording is what was said -->
+    <string name="dream_mishears">Vom Telefon gehört, das sich verhört. Die Aufnahme ist die echte.</string>
+    <!-- Play and pause the recording (verbs) -->
+    <string name="dream_play">Abspielen</string>
+    <string name="dream_pause">Pause</string>
+    <string name="dream_cannot_play">Diese Aufnahme kann nicht abgespielt werden.</string>
+    <string name="dream_delete">Diesen Traum löschen</string>
+    <!-- The same row after one tap: a second tap deletes -->
+    <string name="dream_delete_confirm">Löschen — erneut tippen</string>
+
+    <!-- ============================================================ -->
+    <!-- Settings -->
+
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_duraspeed_done">Sie ist eingeschaltet</string>
+    <string name="settings_duraspeed_open">DuraSpeed öffnen</string>
+    <string name="settings_duraspeed">Die DuraSpeed-Einstellung des Telefons kann Dream Log in der Nacht beenden, sodass ein Drücken nie gehört wird. Öffne DuraSpeed, tippe auf Öffnen und schalte Dream Log ein.</string>
+    <!-- Top bar button, read aloud by a screen reader -->
+    <string name="settings_cd_back">Zurück</string>
+    <!-- A switch. "Memo" is the name of another app, the note-taking one -->
+    <string name="settings_notes">Träume in Memo aufbewahren</string>
+    <!-- Under the switch -->
+    <string name="settings_notes_what">Die Worte jedes Traums als Notiz in einem Ordner „Träume“. Die Aufnahmen bleiben hier.</string>
+    <!-- Said when the switch is pressed and Memo is not on the phone, or is too old to take dreams -->
+    <string name="settings_notes_missing">Memo ist auf diesem Telefon nicht installiert.</string>
+    <!-- Said when Memo is installed but its version has no way of taking dreams -->
+    <string name="settings_notes_too_old">Memo ist installiert, aber diese Version kann keine Träume annehmen. Aktualisiere Memo und versuche es erneut.</string>
+    <!-- Said when Memo is on the phone but has not been given a place to keep notes -->
+    <string name="settings_notes_not_set_up">Memo hat noch keinen Ort für Notizen. Öffne Memo und wähle zuerst einen Ort.</string>
+    <!-- Said when Memo will not take dreams from this copy of Dream Log -->
+    <string name="settings_notes_refused">Memo nimmt Träume nur vom veröffentlichten Dream Log an, und dies ist nicht es.</string>
+    <!-- Said when the app answering in Memo's place is not the released Memo, so this app sends it nothing -->
+    <string name="settings_notes_not_memo">Die App, die sich als Memo meldet, ist nicht das veröffentlichte Memo, daher wurde nichts gesendet.</string>
+    <!-- Said when Memo could not be reached for any other reason -->
+    <string name="settings_notes_failed">Memo hat nicht geantwortet. Nichts wurde geändert.</string>
+    <!-- Button that closes that message -->
+    <string name="settings_close">Schließen</string>
+
+    <!-- ============================================================ -->
+    <!-- The notification shown while armed -->
+
+    <!-- The notification channel's name, in the phone's notification settings -->
+    <string name="channel_armed">Scharf geschaltet</string>
+    <string name="notification_armed">Für die Nacht scharf geschaltet</string>
+    <string name="notification_armed_how">Drück eine Lautstärketaste, um einen Traum aufzunehmen</string>
+    <!-- The name of the pretend speaker the app plays to while armed, so the volume keys come
+         to it. It can show in the phone's list of places sound goes. -->
+    <string name="route_keys">Dream Log-Lautstärketasten</string>
+
+    <!-- ============================================================ -->
+    <!-- About dialog. Keep the names of the app, projects and licences as they are -->
+
+    <!-- Heading. %1$s is the version number, e.g. 0.1.0 -->
+    <string name="about_title">Dream Log %1$s</string>
+    <string name="about_what">Schalte es vor dem Schlafen scharf. Wenn dich ein Traum weckt, drück im Dunkeln eine Lautstärketaste und erzähl ihn; bis zum Morgen ist er aufgeschrieben, auf dem Telefon selbst transkribiert.</string>
+    <string name="about_privacy_title">Datenschutz</string>
+    <string name="about_privacy">Das Mikrofon wird nur verwendet, während du aufnimmst. Die App sendet eine Aufnahme nie irgendwohin: Sie verlassen das Telefon nur in einer Sicherung, die du selbst speicherst, an den Ort, den du wählst. „Feed the llamas“ in Über öffnet eine Spenden-Seite (square.link) in deinem Browser, nur wenn du darauf tippst. Die App sendet dorthin nichts; wenn du spendest, wird die Zahlung auf dieser Seite von Square abgewickelt, nicht von dieser App.</string>
+    <string name="about_privacy_net">Die App geht nur online, um das Spracherkennungsmodell für eine andere Sprache als Englisch zu laden, ein Download, der nichts von dir Aufgenommenes enthält, und, falls du es in den Einstellungen einschaltest, um die Worte deiner Träume an dein eigenes Nextcloud zu senden. Sie verbindet sich nur mit den Servern, die du eingerichtet hast, deine Anmeldedaten werden auf diesem Telefon verschlüsselt gehalten, und nichts wird an den Hersteller der App gesendet.</string>
+    <string name="about_privacy_rest">Wenn du Träume in Memo aufbewahrst, hat Memo die Worte. Es gibt keine Werbung, keine Analysen und kein Tracking. Exporte gehen nur dorthin, wo du sie speichern willst.</string>
+    <string name="about_terms_title">Bedingungen</string>
+    <string name="about_terms">Diese App ist freie Software unter der GNU General Public License, ausschließlich Version 3. Sie kommt ohne Gewährleistung: Nutze sie auf eigenes Risiko. Sie ist ein Tagebuchwerkzeug, kein medizinischer oder fachlicher Rat, und die Worte, die sie erzeugt, können falsch sein. Eine Spende über „Feed the llamas“ ist freiwillig und schaltet nichts frei: Die App ist mit oder ohne Spende dieselbe.</string>
+    <!-- The name of the app's licence -->
+    <string name="about_licence">GNU General Public License v3</string>
+    <string name="about_icons">Symbole aus Material Symbols, Apache 2.0</string>
+    <!-- The donation link label, beside a drawing of a llama. A fixed phrase: a verb and an object, so the reader knows what pressing it does -->
+    <string name="about_feed_the_llamas">Feed the llamas</string>
+    <!-- Said when the phone has nothing that can open a web address -->
+    <!-- Button that closes the About dialog -->
+    <string name="about_close">Schließen</string>
+    <!-- The language dreams are heard in -->
+    <string name="speech_title">Sprache, in der Träume gehört werden</string>
+    <!-- Under the row while the other languages' model downloads: "Deutsch: downloading, 40%" -->
+    <string name="speech_downloading">%1$s: wird geladen, %2$d%%</string>
+    <string name="speech_failed">%1$s: Der Download wurde nicht beendet. Tippe, um es erneut zu versuchen.</string>
+    <string name="speech_note">Englisch ist eingebaut. Jede andere Sprache braucht ein zweites Hörverstehensmodell, etwa 60 MB, einmalig von Hugging Face über das Internet geladen. Der Download enthält nichts von dir Aufgenommenes. Wenn du wieder Englisch wählst, wird es gelöscht.</string>
+    <string name="speech_current">%1$s (aktuell)</string>
+    <string name="speech_stop_ask">Download stoppen? Die Sprache bleibt, wie sie ist.</string>
+    <string name="speech_stop">Download stoppen</string>
+    <string name="speech_cancel">Abbrechen</string>
+    <string name="speech_download">Herunterladen (60 MB)</string>
+    <string name="speech_ask">Modell für %1$s herunterladen?</string>
+    <!-- On the main screen, only when the phone's language differs from the one dreams are heard in: "Dreams are heard in English. This phone is set to Polski." -->
+    <string name="offer_text">Träume werden auf %1$s gehört. Dieses Telefon ist auf %2$s eingestellt.</string>
+    <string name="offer_yes">Auf %1$s hören</string>
+    <string name="offer_no">Nicht jetzt</string>
+    <string name="offer_note">Das Hören in einer anderen Sprache als Englisch lädt einmalig ein Hörverstehensmodell von etwa 60 MB. Die Einstellungen können es jederzeit ändern.</string>
+    <string name="offer_stop">Stopp</string>
+    <!-- ============================================================ -->
+    <!-- Settings > Nextcloud: keeping the words in the reader's own Nextcloud -->
+
+    <!-- Settings > Backup: every dream, with its recording, in one file the person keeps -->
+    <string name="backup_title">Sicherung speichern</string>
+    <string name="backup_what">Jeder Traum, seine Aufnahme und seine Worte, in einer Zip-Datei, deren Ort du wählst. Nicht gespeichert: die Sprache, in der Träume gehört werden, die Nextcloud-Anmeldung und der Memo-Schalter.</string>
+    <string name="restore_title">Aus einer Sicherung wiederherstellen</string>
+    <string name="restore_what">Liest eine mit Sicherung speichern erstellte Zip-Datei und fügt die Träume hinzu, die noch nicht auf diesem Telefon sind. Träume, die schon hier sind, werden nicht geändert oder entfernt.</string>
+    <string name="backup_saved">Sicherung gespeichert.</string>
+    <string name="backup_not_saved">Die Sicherung konnte nicht geschrieben werden, daher wurde keine Datei behalten.</string>
+    <!-- %1$d dreams added, %2$d already here -->
+    <string name="restore_done">Wiederhergestellt. %1$d Träume hinzugefügt, %2$d schon vorhanden.</string>
+    <string name="restore_not_ours">Diese Datei ist keine Sicherung dieser App. Nichts wurde geändert.</string>
+    <string name="restore_newer">Diese Sicherung wurde von einer neueren Version dieser App erstellt. Aktualisiere die App und versuche es erneut. Nichts wurde geändert.</string>
+    <string name="restore_damaged">Diese Sicherung ist beschädigt, daher wurde nichts davon verwendet. Nichts wurde geändert.</string>
+    <string name="restore_unreadable">Diese Datei konnte nicht gelesen werden. Nichts wurde geändert.</string>
+
+    <string name="nc_title">Nextcloud</string>
+    <string name="nc_row_off">Aus. Deine Träume bleiben auf diesem Telefon.</string>
+    <string name="nc_row_signed_in">Angemeldet, sendet nicht</string>
+    <string name="nc_row_on">Sendet die Worte deiner Träume</string>
+    <string name="nc_explain">Dream Log kann eine Kopie der Worte deiner Träume in deinem eigenen Nextcloud aufbewahren, damit sie den Verlust dieses Telefons überstehen. Es ist aus, und nichts verlässt das Telefon, bis du dich hier anmeldest und das Senden einschaltest. Nur die Worte gehen, als reine Textdateien, nie die Aufnahmen. Sie gehen über eine verschlüsselte https-Verbindung in den Ordner, den du wählst.</string>
+    <string name="nc_private">Dein Nextcloud-Passwort wird hier nie eingegeben: Du gibst ein App-Passwort ein, das nur für dieses Telefon erstellt wurde (oder meldest dich auf der Seite von Nextcloud selbst an, die diesem Telefon eines ausstellt). Es wird auf dem Telefon versiegelt mit einem Schlüssel im Schlüsselspeicher des Telefons gehalten, der nicht herauskopiert werden kann, und du kannst es jederzeit in den Sicherheitseinstellungen von Nextcloud zurücknehmen. Die Dateien in Nextcloud sind gewöhnlicher Text, daher kann jeder, der dieses Konto öffnen kann, sie lesen. Bei eingeschaltetem Senden löscht das Löschen eines Traums hier seine Kopie dort. Das Ausschalten des Sendens lässt die Kopien, die schon dort sind, bestehen. Nichts geht an den Hersteller der App.</string>
+    <string name="nc_account">Konto</string>
+    <string name="nc_signed_in">%1$s auf %2$s</string>
+    <string name="nc_send">Träume an Nextcloud senden</string>
+    <string name="nc_send_what">Die Worte jedes Traums, jetzt und sobald sie kommen.</string>
+    <string name="nc_behind">Der letzte Versuch kam nicht durch. Es versucht es erneut, wenn sich ein Traum ändert und wenn die App geöffnet wird.</string>
+    <string name="nc_folder">Ordner in Nextcloud</string>
+    <string name="nc_folder_note">Der Ordner in deinen Nextcloud-Dateien, in den die Träume gehen. Er wird angelegt, falls er fehlt.</string>
+    <string name="nc_sign_out">Abmelden</string>
+    <string name="nc_sign_out_armed">Abmelden — erneut tippen</string>
+    <string name="nc_sign_out_note">Beendet das Senden und löscht das App-Passwort dieses Telefons, in Nextcloud und hier. Kopien, die schon in Nextcloud sind, bleiben.</string>
+    <string name="nc_address">Nextcloud-Adresse</string>
+    <string name="nc_address_note">So wie du Nextcloud im Browser öffnest, beginnend mit https://.</string>
+    <string name="nc_not_set">Nicht festgelegt</string>
+    <string name="nc_sign_in">Anmelden</string>
+    <string name="nc_sign_in_note">Prüft sie beim Server und behält sie dann</string>
+    <string name="nc_waiting">Warte auf den Browser</string>
+    <string name="nc_waiting_note">Melde dich dort an und erteile Zugriff, dann komm zurück. Tippe, um das Warten zu beenden.</string>
+    <string name="nc_checking">Prüfe</string>
+    <string name="nc_checking_note">Fragt den Server. Tippe, um abzubrechen.</string>
+    <string name="nc_browser">Stattdessen mit dem Browser anmelden</string>
+    <string name="nc_browser_note">Öffnet die Anmeldeseite von Nextcloud selbst und braucht nur die Adresse</string>
+    <string name="nc_test">Testen</string>
+    <string name="nc_test_note">Fragt den Server und behält nichts</string>
+    <string name="nc_test_good">Das funktioniert. Nichts wurde behalten; tippe auf Anmelden, um es zu behalten.</string>
+    <string name="nc_password_typed">Eingegeben</string>
+    <string name="nc_bad_address">Das ist keine Adresse. Gib den Namen des Servers ein, etwa cloud.example.org.</string>
+    <string name="nc_not_found">Dieser Server konnte nicht gefunden werden. Prüfe die Schreibweise des Namens.</string>
+    <string name="nc_certificate">Dem Zertifikat des Servers konnte nicht vertraut werden, daher wurde nichts an ihn gesendet. Prüfe die Adresse.</string>
+    <string name="nc_not_nextcloud">Diese Adresse hat geantwortet, aber nicht als Nextcloud.</string>
+    <string name="nc_wrong_password">Der Server hat diesen Anmeldenamen und dieses Passwort abgelehnt. Nutze ein in den Sicherheitseinstellungen von Nextcloud erstelltes App-Passwort.</string>
+    <string name="nc_other">Der Server hat so geantwortet, wie Dream Log es nicht versteht. Versuche es gleich noch einmal.</string>
+    <string name="nc_user">Anmeldename</string>
+    <string name="nc_user_note">Der Name, mit dem du dich bei Nextcloud anmeldest.</string>
+    <string name="nc_app_password">App-Passwort</string>
+        <string name="nc_app_password_how">Erstellt in Nextcloud unter Einstellungen, Sicherheit, Geräte und Sitzungen: Neues App-Passwort erstellen. Nicht dein Nextcloud-Passwort.</string>
+    <string name="nc_plain_http">Die Adresse muss mit https:// beginnen. Dream Log sendet nichts unverschlüsselt.</string>
+    <string name="nc_unreachable">Nextcloud konnte unter dieser Adresse nicht erreicht werden.</string>
+    <string name="nc_refused">Nextcloud hat die Anmeldung nicht angenommen.</string>
+    <string name="nc_no_browser">Auf diesem Telefon gibt es keinen Browser, mit dem du dich anmelden könntest. Gib stattdessen ein App-Passwort ein.</string>
+    <string name="nc_not_kept">Das App-Passwort konnte auf diesem Telefon nicht sicher aufbewahrt werden, daher wurde es nicht behalten.</string>
+    <string name="nc_timed_out">Die Anmeldung dauerte länger, als Nextcloud erlaubt. Versuche es erneut.</string>
+    <string name="nc_bad_link">Der Server hat eine Anmeldeseite unter einer anderen Adresse oder ohne https gesendet, daher wurde sie nicht geöffnet. Gib stattdessen ein App-Passwort ein.</string>
+    <!-- After signing in on Nextcloud's page, the server named an address for the account other than the one typed -->
+    <string name="nc_other_server">Nextcloud hat für dieses Konto eine andere Adresse genannt oder eine ohne https, daher wurde die Anmeldung nicht behalten und ihr App-Passwort zurückgenommen. Gib stattdessen ein App-Passwort ein.</string>
+    <string name="nc_needs_address">Lege zuerst die Nextcloud-Adresse fest.</string>
+    <string name="nc_needs_user">Lege zuerst den Anmeldenamen fest, dann das App-Passwort.</string>
+    <string name="nc_cancel">Abbrechen</string>
+    <string name="nc_save">Speichern</string>
+    <string name="nc_show_key">Schlüssel anzeigen</string>
+    <string name="nc_hide_key">Schlüssel verbergen</string>
+    <!-- The phone's one Nextcloud account, held by Home (shared-homeaccount). -->
+    <string name="home_account_use">Das Nextcloud-Konto des Telefons nutzen</string>
+    <string name="home_account_in_use">%1$s auf %2$s, von Home.</string>
+    <string name="home_account_stop">Nicht mehr nutzen</string>
+    <string name="home_account_signed_out">Home ist von Nextcloud abgemeldet, also diese App auch. Deine %1$s bleiben auf dem Telefon.</string>
+    <string name="home_account_what">Träume</string>
+    <string name="nc_home_stop_note">Beendet das Senden und gibt Homes Konto hier frei. Home bleibt angemeldet, und Kopien, die schon in Nextcloud sind, bleiben.</string>
+    <string name="nc_home_stop_note_out">Gibt Homes Konto hier frei, damit du dich stattdessen hier anmelden kannst. Kopien, die schon in Nextcloud sind, bleiben.</string>
+
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s braucht hier keinen Lizenztext.</string>
+    <string name="licences_licence">Dream Log ist freie Software: GPL-3.0-only, Urheber wander wildwood. Die Spracherkennung ist whisper.cpp, unter seiner eigenen MIT-Lizenz einkompiliert (der Hinweis liegt auch in den Assets der App). Worauf es aufbaut, behält seine eigenen Lizenzen, unten aufgeführt.</string>
+    <string name="licences_back">Zurück</string>
+    <string name="about_no_browser_address">Kein Browser installiert. Die Adresse ist %1$s.</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (vollständiger Text)</string>
+    <string name="licences_full_apache">Apache License 2.0 (vollständiger Text)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (vollständiger Text)</string>
+    <string name="licences_full_mpl">Mozilla Public License 2.0 (vollständiger Text)</string>
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">An %1$s schreiben</string>
+    <string name="about_no_mail_app">Keine E-Mail-App installiert. Die Adresse ist %1$s.</string>
+    <!-- shared-about: what a screen reader says for an About drawer, the heading passed in -->
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_intro_head">Was sie tut</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood gemacht, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Damit ist wander wildwood der Verantwortliche für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon. Das Einzige, was hinausgeht, sind die oben beschriebenen Anfragen: ein Download eines Spracherkennungsmodells von Hugging Face, der nichts von dir Aufgenommenes enthält, und, nur wenn du das Senden an Nextcloud einschaltest, die Worte deiner Träume an dein eigenes Nextcloud. Nichts kommt beim Entwickler an.</string>
+    <string name="privacy_contact_title">Wie du uns erreichst</string>
+    <string name="privacy_contact">Schreib an email@wanderthe.dev, zu deinen Daten oder zu allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du verlangen, die über dich gespeicherten Daten einzusehen, sie berichtigen oder löschen zu lassen, ihre Nutzung einzuschränken oder ihr zu widersprechen, eine Kopie mitzunehmen, eine Einwilligung zu widerrufen und dich bei einer Datenschutzbehörde zu beschweren. Da die App das, was sie speichert, nur auf deinem Telefon hält, kannst du das meiste selbst tun: lösche einen Traum in der App (bei eingeschaltetem Senden an Nextcloud geht seine Kopie auf deinem Server ebenfalls), speichere jeden Traum in einer Datei mit Sicherung speichern, lösche die App-Daten in den Android-Einstellungen oder deinstalliere die App. Was Hugging Face bei einem Modell-Download erhält, ist von seiner eigenen Datenschutzerklärung abgedeckt (huggingface.co/privacy). Ein eigener Server ist deiner: Was er behält, liegt bei dir.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App gibt dem Entwickler keine personenbezogenen Daten, daher braucht der Entwickler dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und deine eigene Nutzung. Wenn sie einen Dienst oder Server kontaktiert, tut sie das, um eine von dir genutzte Funktion bereitzustellen (Artikel 6 Absatz 1 Buchstabe b DSGVO).</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die App-Daten in den Android-Einstellungen löschst oder die App deinstallierst. Alles, was außerhalb der App gespeichert, geteilt oder synchronisiert wird, bleibt dort, bis es dort entfernt wird. Wie lange ein Dienst oder Server eine Anfrage behält, bestimmt, wer ihn betreibt.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon ist, folgt die App seinem Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus an ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="settings_dark">Dunkelmodus</string>
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+    <string name="selection_more">Mehr</string>
+    <!-- KeepRunning: the notification that stands while work goes on after the app is left -->
+    <string name="keep_channel">Träume werden aufgeschrieben</string>
+    <string name="keep_text">Schreibt auf, was gesagt wurde</string>
+</resources>
